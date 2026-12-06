@@ -1,0 +1,1078 @@
+{
+  "format": "perpetual v1",
+  "spec": "PERPETUAL_SPEC.md",
+  "context_hex": "70657270657475616c206c6963656e736520763100",
+  "keys": [
+    {
+      "kid": 1,
+      "seed": "0707070707070707070707070707070707070707070707070707070707070707",
+      "public": "ea4a6c63e29c520abef5507b132ec5f9954776aebebe7b92421eea691446d22c"
+    },
+    {
+      "kid": 2,
+      "seed": "2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a",
+      "public": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+    },
+    {
+      "kid": 3,
+      "seed": "9999999999999999999999999999999999999999999999999999999999999999",
+      "public": "332ebe8d27cb7323b3a401c1c13b5dd64bccc0e10ecda1c2b5d11a03779a85e5"
+    }
+  ],
+  "sign": [
+    {
+      "case": "basic",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070010000003a510000a75200000b4578616d706c65204c7464",
+      "key": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "kid_2",
+      "input": {
+        "kid": 2,
+        "product": "demo-app",
+        "id": 2,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1.",
+      "payload": "01020864656d6f2d617070020000003a510000a75200000b4578616d706c65204c7464",
+      "key": "demo1.AQIIZGVtby1hcHACAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQOsgB6tlrKqLb5Ti8CJuppq1FHkDTmwRJmqc1YEErE_cmj0Y084HP9RNZoMgnHCu4nAxWgi5PdErj1Y9p6JwgO",
+      "license": {
+        "kid": 2,
+        "product": "demo-app",
+        "id": 2,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "name_cyrillic",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 3,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Ольга Петрова"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070030000003a510000a752000019d09ed0bbd18cd0b3d0b020d09fd0b5d182d180d0bed0b2d0b0",
+      "key": "demo1.AQEIZGVtby1hcHADAAAAOlEAAKdSAAAZ0J7Qu9GM0LPQsCDQn9C10YLRgNC-0LLQsCiGr8Z1zNT7_LO4bZO4-hVLdCJ70OUpV0MGLeUoxRYXnvJhY-SfqvBVGBTN0k5zbflodjQ4XtjDq-ipKWdQiQ8",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 3,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Ольга Петрова"
+      }
+    },
+    {
+      "case": "name_georgian",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 4,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "ნინო ბერიძე"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070040000003a510000a75200001fe1839ce18398e1839ce1839d20e18391e18394e183a0e18398e183abe18394",
+      "key": "demo1.AQEIZGVtby1hcHAEAAAAOlEAAKdSAAAf4YOc4YOY4YOc4YOdIOGDkeGDlOGDoOGDmOGDq-GDlI--qAGdGObDsQlnXoOzesG-83ct3pqkJWEZwqDE9mgsRx7u3XVFLulEQMt-FICG6eIIaj_4of2tvxUNTPb5QwI",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 4,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "ნინო ბერიძე"
+      }
+    },
+    {
+      "case": "name_empty",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 5,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": ""
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070050000003a510000a752000000",
+      "key": "demo1.AQEIZGVtby1hcHAFAAAAOlEAAKdSAAAA4yI784lhYkKwI3yffNNFPLlia8AIPktnROVKbqaUigp906XBqDX77ackeeZMBodsm-rNcMjGRaU7Gw-m98YnBw",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 5,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": ""
+      }
+    },
+    {
+      "case": "name_200_bytes",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 6,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070060000003a510000a7520000c86e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e",
+      "key": "demo1.AQEIZGVtby1hcHAGAAAAOlEAAKdSAADIbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm6K55LZMa72vYAzIqhNpChncEysq0I1BUG8Y4h99Q-JmDbs3cl1is4zr6kVrLG2QvvVlHux0ImGgVnLklT6XH0C",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 6,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+      }
+    },
+    {
+      "case": "name_truncated_at_char",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 7,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnж"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070070000003a510000a7520000c76e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e",
+      "key": "demo1.AQEIZGVtby1hcHAHAAAAOlEAAKdSAADHbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubp7ysGlK7-Zk2ye7Z1Xnv5nT1RmUsSBazyTZcDuBr4kWNPNl8pooHL5zSr9nxmbnIyv6atoitwr74GJt_VAIvAo",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 7,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+      }
+    },
+    {
+      "case": "name_truncated_4byte",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 8,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn🙂"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070080000003a510000a7520000c66e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e",
+      "key": "demo1.AQEIZGVtby1hcHAIAAAAOlEAAKdSAADGbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5uxRnaVHVrL-9WQ3nJLI4y9BRciRRSvS3HJwXjWCtRV8hHzbpX7sZP3VagzeQH79xRW1YjeLxQDiR5JWxIhl0OAw",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 8,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+      }
+    },
+    {
+      "case": "one_day_window",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 9,
+        "issued": 20794,
+        "updates_until": 20794,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070090000003a5100003a5100000b4578616d706c65204c7464",
+      "key": "demo1.AQEIZGVtby1hcHAJAAAAOlEAADpRAAALRXhhbXBsZSBMdGQ8jp_RddONv238SScekhHAYhX436NMxkcvMjcgzajoA2kT2iMUipT56DTZEue6xeoFGa3yD1WcaMVEC3Yk04QP",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 9,
+        "issued": 20794,
+        "updates_until": 20794,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "max_numbers",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 4294967295,
+        "issued": 0,
+        "updates_until": 4294967295,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1.",
+      "payload": "01010864656d6f2d617070ffffffff00000000ffffffff0b4578616d706c65204c7464",
+      "key": "demo1.AQEIZGVtby1hcHD_____AAAAAP____8LRXhhbXBsZSBMdGTW03zeht2a80Vyp2NOMwmNGl-WFwxVzqcxEJugOrVy-dixUFlNXsnFR1TO01q1tQYXrnrFl6FB0ifo0lfj8aME",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 4294967295,
+        "issued": 0,
+        "updates_until": 4294967295,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "product_chars",
+      "input": {
+        "kid": 1,
+        "product": "a.b_c-9",
+        "id": 10,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1.",
+      "payload": "010107612e625f632d390a0000003a510000a75200000b4578616d706c65204c7464",
+      "key": "demo1.AQEHYS5iX2MtOQoAAAA6UQAAp1IAAAtFeGFtcGxlIEx0ZMyD7PWNQG--sfsezjxR5mFyOgZB4-Nb8Ej1qUeuk_CFQqYi__zXDyaCjBv_PZV_v-Axn3kdtepUALlHRoXd5gI",
+      "license": {
+        "kid": 1,
+        "product": "a.b_c-9",
+        "id": 10,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    }
+  ],
+  "sign_errors": [
+    {
+      "case": "product_upper",
+      "input": {
+        "kid": 1,
+        "product": "Demo",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1."
+    },
+    {
+      "case": "product_empty",
+      "input": {
+        "kid": 1,
+        "product": "",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1."
+    },
+    {
+      "case": "product_65",
+      "input": {
+        "kid": 1,
+        "product": "ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1."
+    },
+    {
+      "case": "until_before_issued",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 20793,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1."
+    },
+    {
+      "case": "kid_256",
+      "input": {
+        "kid": 256,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1."
+    },
+    {
+      "case": "id_negative",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": -1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1."
+    },
+    {
+      "case": "prefix_no_dot",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "demo1"
+    },
+    {
+      "case": "prefix_upper",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "Demo1."
+    },
+    {
+      "case": "prefix_33",
+      "input": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      },
+      "prefix": "ppppppppppppppppppppppppppppppppp."
+    }
+  ],
+  "verify": [
+    {
+      "case": "ok",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "ok_kid_2",
+      "text": "demo1.AQIIZGVtby1hcHACAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQOsgB6tlrKqLb5Ti8CJuppq1FHkDTmwRJmqc1YEErE_cmj0Y084HP9RNZoMgnHCu4nAxWgi5PdErj1Y9p6JwgO",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 2,
+        "product": "demo-app",
+        "id": 2,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "ok_wrapped_lines",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRX\r\nhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKm\r\ndJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG\r\n0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "ok_spaces_tabs",
+      "text": "  demo1.AQEIZGVtby1hcH \t ABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP\n",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "ok_label_before",
+      "text": "License: demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "ok_other_prefix_inside_label",
+      "text": "old: x1. new: demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "ok_revoked_list_without_this_id",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [
+        2,
+        3
+      ],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "ok_unicode_name",
+      "text": "demo1.AQEIZGVtby1hcHADAAAAOlEAAKdSAAAZ0J7Qu9GM0LPQsCDQn9C10YLRgNC-0LLQsCiGr8Z1zNT7_LO4bZO4-hVLdCJ70OUpV0MGLeUoxRYXnvJhY-SfqvBVGBTN0k5zbflodjQ4XtjDq-ipKWdQiQ8",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 3,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Ольга Петрова"
+      }
+    },
+    {
+      "case": "malformed_empty",
+      "text": "",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_no_prefix",
+      "text": "AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_other_prefix",
+      "text": "other1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_prefix_case",
+      "text": "DEMO1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_padding",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP=",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_plus",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEA+KdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_slash",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEA/KdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_nbsp_inside",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEA AKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_length_mod4_1",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAPA",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_unused_bits",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAAMRXhhbXBsZSBMdGR45RON-xVvlWFI2zbB7HruIKj6lMxKyk-4bUHgl1hcd_H6WtzogB4WsxgPAB6PfIf66i-yAFJ_pt1NOCSqbGkrCB",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_cut",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_too_short",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUI",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_too_long",
+      "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxdemo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "ok_unicode_label_under_limit",
+      "text": "жжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжdemo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "malformed_unicode_label_over_limit",
+      "text": "жжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжdemo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_version_2",
+      "text": "demo1.AgEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQEHqMUN-RF0y-CaqKEFEbvtpwW--wZAP-LszihDz_0R2auNvaxj-m7ZtoE0Vz_8raiJwAxrcpjf8zp5DNq4LoC",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_version_0",
+      "text": "demo1.AAEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGTC96rMZBlsOESHXZyHnXk4tP2dXoJOYpuh0y-nh1HKfJXBNStyc0jzwe447wjDkq_CxYqM9pkxrdgfDdX9j7UO",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_product_empty",
+      "text": "demo1.AQEAAQAAADpRAACnUgAAC0V4YW1wbGUgTHRkCSkZE5HNVxQN3a1yuCV7KsjnGzodrptoCXRbytPoOlheJxem37IF5PKX0SWkx6mmJmFJO0QQHLP_DUBxCvC2DQ",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_product_upper",
+      "text": "demo1.AQEIRGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGRVNcPvkmN-cH8HUGB8NA3_D_lwbtIAaMPKJclBig7fQDR_m_Z9GKqTR0R6EVQVagAGOUYTFsVjD7vgIgBgZd4L",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_product_65",
+      "text": "demo1.AQFBcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQHoBf_bNuK1ddRoZlHMiKMKGElQOpuF6oghZdPy3FdWF0O-WSvY5X21GHzpR6TgaqpZVt74J5wfQSbHHXiBdAD",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_name_201",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAADJbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5uMIBjMDujuk3vjy9iJVmtVs30yuLjW9DlXJ80-cN9P4DuqGyGWDacHN_aGmhaajS3LfJw1M7ylJrFY4cN8kSlBQ",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_name_bad_utf8",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAADRcMo2gsuhM4UwRZ8Yi07qzbWlalMruDBXxupHiUarMUi9ueERneL7CLrHLntFfTgktjGkX4zKVLSx1745L7Hk_G6CQ",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_name_overlong_utf8",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAACwK96rLUiJe1Nr3QCHyNM8E6S0eT64b-XPJlhx6ItOD2OOOKF3x7khvAGVZfUGlGnnNCkY-pOyYqxmRI_iChWs18N",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_name_surrogate_utf8",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAAD7aCAcHgsFskbuhkaBU6WLMllfnGM-o-N2ebwoqcqzXIDX2V1dAPRJR9_bCWtQlwdVR_kKOs6QyxAfZg5pMDGmv8tAA",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "malformed_trailing_byte",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQAtJTA6qJ6mhiNXzMtPfmLb3ftXW8U9SrNOzkjVkEH9cFiPhUaFjb2_fN7LeaD3vj1EQPGvClATt62klwas09FCw",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
+      "case": "unknown_key_kid_3",
+      "text": "demo1.AQMIZGVtby1hcHADAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQFXpWHyVRMVdU3Kpn25J73zYpBLria3BrYjnzh3GYCZ1DL8AVCUnTrHXVBwBeXTzwgUi1EMV6NnVbSjjG1tMQF",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "unknown_key"
+    },
+    {
+      "case": "unknown_key_kid_2_not_trusted",
+      "text": "demo1.AQIIZGVtby1hcHACAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQOsgB6tlrKqLb5Ti8CJuppq1FHkDTmwRJmqc1YEErE_cmj0Y084HP9RNZoMgnHCu4nAxWgi5PdErj1Y9p6JwgO",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1
+      ],
+      "revoked": [],
+      "expect": "unknown_key"
+    },
+    {
+      "case": "forged_sig_bit",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAO",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "forged"
+    },
+    {
+      "case": "forged_r_bit",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT1-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "forged"
+    },
+    {
+      "case": "forged_id_bit",
+      "text": "demo1.AQEIZGVtby1hcHAAAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "forged"
+    },
+    {
+      "case": "forged_wrong_signer",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGS1PyvSXFHHZwxjsdhtRYH1cPiF8ewOx5PafYNQHbqdPmTSJGZy7S3LiKE6QdlOm6kp3go9JkzoY_6OMVsqLDII",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "forged"
+    },
+    {
+      "case": "forged_s_not_canonical",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK9HEoVl_AvOnBF-z4CBPhE6xQG0MTbjEu0hgOnci2ZAf",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "forged"
+    },
+    {
+      "case": "wrong_product",
+      "text": "demo1.AQEJb3RoZXItYXBwAQAAADpRAACnUgAAC0V4YW1wbGUgTHRkCEeVygy3Nki7glQIgQ8IPvH-dqOAUw4Vg-6pFyofExReF7_dhi4F_nmiigUX65rH3ZBSSruDokL6FOTc4s7uDg",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "wrong_product"
+    },
+    {
+      "case": "unknown_key_before_product",
+      "text": "demo1.AQIJb3RoZXItYXBwAQAAADpRAACnUgAAC0V4YW1wbGUgTHRkza6xR1dXYlvRl_Qn9PycFNCY6YjcdzyWIvbAu9V63xQBKz4R9te1qMWE4vnxPoJriQsgFUYlvojxMJvX4ffuAA",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1
+      ],
+      "revoked": [],
+      "expect": "unknown_key"
+    },
+    {
+      "case": "forged_before_product",
+      "text": "demo1.AQEJb3RoZXItYXBwAQAAADpRAACnUgAAC0V4YW1wbGUgTHRkCEeVygy3Nki7glQIgQ8IPvH-dqOAUw4Vg-6pFyofExReF7_dhi4F_nmiigUX65rH3ZBSSruDokL6FOTc4s7uDw",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "forged"
+    },
+    {
+      "case": "revoked",
+      "text": "demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [
+        1
+      ],
+      "expect": "revoked"
+    },
+    {
+      "case": "wrong_product_before_revoked",
+      "text": "demo1.AQEJb3RoZXItYXBwAQAAADpRAACnUgAAC0V4YW1wbGUgTHRkCEeVygy3Nki7glQIgQ8IPvH-dqOAUw4Vg-6pFyofExReF7_dhi4F_nmiigUX65rH3ZBSSruDokL6FOTc4s7uDg",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [
+        1
+      ],
+      "expect": "wrong_product"
+    }
+  ],
+  "days": {
+    "valid": [
+      {
+        "ymd": "1970-01-01",
+        "day": 0
+      },
+      {
+        "ymd": "1970-01-02",
+        "day": 1
+      },
+      {
+        "ymd": "1970-12-31",
+        "day": 364
+      },
+      {
+        "ymd": "1972-02-29",
+        "day": 789
+      },
+      {
+        "ymd": "2000-02-29",
+        "day": 11016
+      },
+      {
+        "ymd": "2000-03-01",
+        "day": 11017
+      },
+      {
+        "ymd": "2024-02-29",
+        "day": 19782
+      },
+      {
+        "ymd": "2026-12-07",
+        "day": 20794
+      },
+      {
+        "ymd": "2100-02-28",
+        "day": 47540
+      },
+      {
+        "ymd": "2100-03-01",
+        "day": 47541
+      },
+      {
+        "ymd": "9999-12-31",
+        "day": 2932896
+      }
+    ],
+    "invalid": [
+      "1969-12-31",
+      "2023-02-29",
+      "2100-02-29",
+      "2026-13-01",
+      "2026-04-31",
+      "2026-00-10",
+      "10000-01-01"
+    ]
+  },
+  "covers": [
+    {
+      "updates_until": 21159,
+      "released": 21158,
+      "released_ymd": "2027-12-06",
+      "expect": true
+    },
+    {
+      "updates_until": 21159,
+      "released": 21159,
+      "released_ymd": "2027-12-07",
+      "expect": true
+    },
+    {
+      "updates_until": 21159,
+      "released": 21160,
+      "released_ymd": "2027-12-08",
+      "expect": false
+    },
+    {
+      "updates_until": 21159,
+      "released": 0,
+      "released_ymd": "1970-01-01",
+      "expect": true
+    }
+  ]
+}
