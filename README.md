@@ -5,7 +5,10 @@ of free updates; it works in every version released up to that day, forever. Key
 Only `std`, no allocator.
 
 The format is PERPETUAL_SPEC.md of the reference implementation in TypeScript. `vectors/` is a copy of its test vectors,
-taken at the commit in `SPEC_SOURCE`; `zig build test` runs every one of them. Zig 0.17.1.
+taken at the commit in `SPEC_SOURCE`; `zig build test` runs every one of them.
+
+This is the **zig-0.14** branch, for programs built with Zig 0.14.1 (for example, for old Windows: `-Dtarget=x86-windows.xp`).
+The main branch is for Zig 0.17.1; the code differs only where the standard library does.
 
 ## Check a key
 

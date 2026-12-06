@@ -226,7 +226,8 @@ pub fn verify(text: []const u8, v: Verifier) Error!License {
     var st = sig.verifier(pk) catch return error.Forged;
     st.update(context);
     st.update(payload);
-    st.verifyStrict() catch return error.Forged;
+    // 0.14 has no verifyStrict: verify() accepts R − (sB − hA) of small order; see WZRDLOG+limitations
+    st.verify() catch return error.Forged;
 
     if (!std.mem.eql(u8, license.product(), v.product)) return error.WrongProduct;
     for (v.revoked) |r| if (r == license.id) return error.Revoked;
