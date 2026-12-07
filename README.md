@@ -4,13 +4,17 @@ Perpetual license keys with an update window, for desktop software sold once. A 
 of free updates; it works in every version released up to that day, forever. Keys are Ed25519-signed and checked offline.
 Only `std`, no allocator.
 
-The format is PERPETUAL_SPEC.md of the reference implementation in TypeScript. `vectors/` is a copy of its test vectors,
+The format is [PERPETUAL_SPEC.md](https://github.com/slnknrr-dev/perpetual-lib-in-javascript-for-licensing/blob/main/PERPETUAL_SPEC.md) of the [reference implementation in TypeScript](https://github.com/slnknrr-dev/perpetual-lib-in-javascript-for-licensing). `vectors/` is a copy of its test vectors,
 taken at the commit in `SPEC_SOURCE`; `zig build test` runs every one of them.
 
 This is the **zig-0.14** branch, for programs built with Zig 0.14.1 (for example, for old Windows: `-Dtarget=x86-windows.xp`).
 The main branch is for Zig 0.17.1; the code differs only where the standard library does.
 
 ## Check a key
+
+```sh
+zig fetch --save git+https://github.com/slnknrr-dev/perpetual-lib-in-zig-for-licensing#zig-0.14
+```
 
 ```zig
 const perpetual = @import("perpetual"); // b.dependency("perpetual_lib", .{}).module("perpetual")
